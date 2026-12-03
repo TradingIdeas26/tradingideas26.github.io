@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$RGTI &middot; 5-year valuation &middot; TradingIdeas26</title>
+<meta name="description" content="My 5-year valuation on revenue, with its arithmetic. Research by @TradingIdeas26. Not investment advice.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="$RGTI · My 5-year valuation: +78%">
+<meta property="og:description" content="My 5-year valuation on revenue, with its arithmetic. Research by @TradingIdeas26. Not investment advice.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://tradingideas26.github.io/v/RGTI-20261203-133917.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://tradingideas26.github.io/v/RGTI-20261203-133917.png">
+<meta name="twitter:image:alt" content="$RGTI · My 5-year valuation: +78%">
+<meta name="twitter:site" content="@TradingIdeas26">
+<meta name="twitter:title" content="$RGTI · My 5-year valuation: +78%">
+<meta name="twitter:description" content="My 5-year valuation on revenue, with its arithmetic. Research by @TradingIdeas26. Not investment advice.">
+<meta name="theme-color" content="#0b1020">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#060a13;--ink:#e8edf5;--muted:#93a1b5;--line:rgba(148,163,184,.16);
+--card:rgba(13,20,36,.72);--up1:#34d399;--up2:#22d3ee;--dn1:#fb7185;--dn2:#f59e0b;--b:#a5b4fc}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+background:radial-gradient(900px 620px at -10% -10%,rgba(124,58,237,.9),transparent 60%),
+radial-gradient(820px 560px at 110% 0%,rgba(6,182,212,.8),transparent 58%),
+radial-gradient(900px 720px at 50% 115%,rgba(16,185,129,.6),transparent 60%),#0b1020;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;
+background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:44px 44px;
+-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000 25%,transparent 72%);
+mask-image:radial-gradient(ellipse at 50% 0%,#000 25%,transparent 72%)}
+main{position:relative;max-width:760px;margin:0 auto;padding:18px 16px 56px}
+a{color:inherit}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 0 22px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+background:linear-gradient(135deg,var(--up1),var(--up2));box-shadow:0 6px 24px rgba(34,211,238,.35)}
+.brand b{display:block;font-size:.98rem;letter-spacing:-.01em}
+.brand small{display:block;color:var(--muted);font-size:.74rem;margin-top:-2px}
+.pill{font-size:.82rem;font-weight:600;text-decoration:none;padding:8px 14px;border-radius:999px;
+border:1px solid var(--line);background:rgba(255,255,255,.04);white-space:nowrap}
+.hero h1{font-size:clamp(2rem,7vw,2.8rem);line-height:1.05;letter-spacing:-.03em;margin:0}
+.hero .name{color:var(--muted);font-size:1rem;margin:6px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.chip{font-size:.74rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.frame{position:relative;margin:22px 0 14px;padding:22px 20px;border-radius:22px;
+border:1px solid transparent;
+background:linear-gradient(var(--card),var(--card)) padding-box,
+linear-gradient(135deg,rgba(52,211,153,.75),rgba(34,211,238,.35) 45%,rgba(165,180,252,.35)) border-box;
+box-shadow:0 20px 60px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.02) inset;
+-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.eyebrow{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.big{font-size:clamp(3.4rem,15vw,5.2rem);line-height:1;font-weight:800;letter-spacing:-.04em;margin:6px 0 4px;
+background:linear-gradient(90deg,var(--up1),var(--up2));-webkit-background-clip:text;background-clip:text;color:transparent;
+font-variant-numeric:tabular-nums}
+.big.neg{background:linear-gradient(90deg,var(--dn1),var(--dn2));-webkit-background-clip:text;background-clip:text}
+.sub{color:var(--muted);margin:0 0 16px}
+.eq{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:4px 0 12px}
+.term{flex:1 1 140px;min-width:0;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.035);border:1px solid var(--line)}
+.term .k{display:block;font-size:.72rem;color:var(--muted);line-height:1.25}
+.term .v{display:block;font-size:1.18rem;font-weight:700;font-variant-numeric:tabular-nums;margin-top:2px}
+.term.hl{border-color:rgba(52,211,153,.55);background:rgba(52,211,153,.08)}
+.op{font-weight:700;color:var(--up2);font-size:.95rem;padding:0 2px;white-space:nowrap}
+.note{font-size:.9rem;color:var(--muted);margin:6px 0 0}
+.note b{color:var(--ink)}
+.cta-line{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;
+margin:0 0 8px;padding:12px 14px;border-radius:14px;border:1px dashed var(--line);font-size:.9rem;color:var(--muted)}
+.btn{display:inline-block;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:12px;
+color:#051016;background:linear-gradient(90deg,var(--up1),var(--up2));box-shadow:0 8px 26px rgba(34,211,238,.25)}
+.btn.ghost{color:var(--ink);background:rgba(255,255,255,.05);border:1px solid var(--line);box-shadow:none}
+.detail{margin-top:56px;padding-top:26px;border-top:1px solid var(--line)}
+.detail h2{font-size:1.25rem;letter-spacing:-.02em;margin:0}
+.muted-p{color:var(--muted);margin:4px 0 14px;font-size:.92rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:14px 0}
+.card{padding:16px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.card-k{font-size:.78rem;color:var(--muted)}
+.card-v{font-size:1.9rem;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.card-s{font-size:.86rem}
+.card-n{font-size:.8rem;color:var(--muted);margin-top:4px}
+.card.muted{opacity:.85}
+.chartbox{margin:16px 0 6px;padding:10px 8px 6px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.chart{width:100%;height:auto;display:block}
+.chart .g{stroke:rgba(148,163,184,.12)}
+.chart .today{stroke:rgba(148,163,184,.45);stroke-dasharray:4 5}
+.chart .ax{fill:#7f8ca0;font-size:11px}
+.chart .ln{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.chart .lb{font-size:12px;font-weight:700}
+.c-a.ln{stroke:var(--up1)} .c-a.dot{fill:var(--up1)} .c-a.lb{fill:var(--up1)}
+.c-b.ln{stroke:var(--b);stroke-dasharray:7 6} .c-b.dot{fill:var(--b)} .c-b.lb{fill:var(--b)}
+.c-c.ln{stroke:var(--dn2);stroke-dasharray:2 6} .c-c.dot{fill:var(--dn2)} .c-c.lb{fill:var(--dn2)}
+figcaption{display:flex;gap:14px;flex-wrap:wrap;padding:6px 8px 4px;font-size:.8rem;color:var(--muted)}
+.key i{display:inline-block;width:18px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
+.key.c-a i{background:var(--up1)} .key.c-b i{background:var(--b)} .key.c-c i{background:var(--dn2)}
+h3{font-size:1rem;margin:22px 0 6px}
+table{width:100%;border-collapse:collapse;font-size:.92rem;font-variant-numeric:tabular-nums}
+td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.8rem}
+.detail p{color:#c5cfdd}
+.cta{margin:40px 0 0;padding:24px 20px;border-radius:22px;text-align:center;
+background:radial-gradient(600px 200px at 50% 0%,rgba(52,211,153,.18),transparent 70%),var(--card);border:1px solid var(--line)}
+.cta h2{font-size:1.35rem;letter-spacing:-.02em;margin:0 0 6px}
+.cta p{color:var(--muted);margin:0 auto 16px;max-width:520px}
+.cta .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+footer{margin-top:28px;font-size:.78rem;color:#7f8ca0}
+footer p{margin:6px 0}
+/* design review 2026-09-30: a label under the number, the disclaimer inside
+   the frame (a screenshot of the frame alone must still say what it is), a
+   narrow chart for phones, and the equation as a calculator tape */
+.big-k{font-size:1.05rem;font-weight:600;margin:0 0 6px}
+.own{margin:14px 0 0;font-size:.8rem;color:var(--muted)}
+.chart.narrow{display:none}
+@media (max-width:480px){.chart.wide{display:none}.chart.narrow{display:block}}
+.key.today i{height:0;border-top:2px dashed var(--muted);background:none}
+@media (min-width:701px){.eq{flex-wrap:nowrap}.term{flex:1 1 0}}
+@media (max-width:700px){.eq{display:grid;grid-template-columns:minmax(6rem,max-content) 1fr;gap:6px 10px}
+.eq .term{grid-column:2}.eq .op{grid-column:1;justify-self:end;align-self:center;padding:0}}
+
+.frame{--sa:var(--acc,var(--up1,var(--g,#0e6b47)))}
+.fhead{font-size:clamp(1.25rem,4.4vw,1.7rem);line-height:1.3;font-weight:700;letter-spacing:-.01em;
+margin:8px 0 16px;color:var(--ink)}
+.fhead em{font-style:normal;color:var(--sa)}
+.tape{display:none}
+.kpis{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:8px;margin:0 0 4px}
+.kpi{padding:12px 12px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);min-width:0}
+.kpi span{display:block;font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);
+white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kpi b{display:block;font-size:1.2rem;font-variant-numeric:tabular-nums;margin-top:4px;color:var(--ink);white-space:nowrap}
+.kpi.main b{font-size:2.2rem;line-height:1.05;color:var(--sa)}
+@media (max-width:600px){.kpis{grid-template-columns:1fr 1fr 1fr}.kpi.main{grid-column:1/-1}}
+.steps{list-style:none;margin:16px 0 8px;padding:0;display:grid;gap:10px}
+.steps li{display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start;padding:14px 14px 12px;
+border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.sn{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+color:var(--bg,#fff);background:var(--sa)}
+.sb{min-width:0}
+.st{font-weight:700;font-size:1.02rem;margin:3px 0 2px;color:var(--ink)}
+.sb p{margin:0 0 10px;font-size:.95rem;color:var(--muted)}
+.sb p b{color:var(--ink)}
+.bars{display:flex;align-items:stretch;gap:6px;height:150px}
+.bar{flex:1 1 0;min-width:0;display:flex;flex-direction:column}
+.bar .tr{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.bar b{font-size:.8rem;font-variant-numeric:tabular-nums;margin-bottom:4px;white-space:nowrap;color:var(--ink)}
+.bar i{display:block;width:100%;border-radius:5px 5px 2px 2px;background:var(--sa);opacity:.32}
+.bar.end i{opacity:1}
+.bar.end b{font-size:.92rem}
+.bar small{display:block;height:1.3em;font-size:.68rem;color:var(--muted);margin-top:5px;white-space:nowrap;
+text-align:center}
+.bar:first-child small{text-align:left}
+.bar.end small{text-align:right}
+.calc{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:10px 12px;border-radius:8px;
+border:1px solid var(--sa);background:color-mix(in srgb,var(--sa) 9%,transparent)}
+.calc span{color:var(--muted);font-variant-numeric:tabular-nums}
+.calc b{font-size:1.3rem;font-variant-numeric:tabular-nums;color:var(--ink)}
+.trust{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.tb{font-size:.72rem;font-weight:600;padding:3px 9px;border-radius:999px;border:1px solid var(--line);
+color:var(--ink);white-space:nowrap}
+@media (max-width:420px){.steps li{grid-template-columns:26px 1fr;gap:10px;padding:12px 10px}
+.sn{width:26px;height:26px;font-size:.8rem}.bars{gap:4px;height:130px}.bar b{font-size:.72rem}}
+
+body{font-family:"Plus Jakarta Sans",Inter,system-ui,-apple-system,sans-serif}
+.frame{--sa:#5eead4;border-radius:26px;padding:24px 20px;
+background:linear-gradient(rgba(16,22,44,.78),rgba(16,22,44,.78)) padding-box,
+linear-gradient(135deg,rgba(94,234,212,.85),rgba(129,140,248,.6),rgba(192,132,252,.6)) border-box}
+.eyebrow{color:#a5b4fc;font-weight:700;letter-spacing:.12em}
+.fhead{font-weight:800;font-size:clamp(1.35rem,4.8vw,1.85rem);letter-spacing:-.02em}
+.fhead em{background:linear-gradient(90deg,#5eead4,#818cf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.kpi{border-radius:16px;background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.10)}
+.kpi.main b{background:linear-gradient(90deg,#5eead4,#818cf8,#c084fc);-webkit-background-clip:text;
+background-clip:text;color:transparent;font-weight:800}
+.steps li{border-radius:18px;background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.09)}
+.sn{background:linear-gradient(135deg,#5eead4,#818cf8);color:#0b1020}
+.bar i{background:linear-gradient(180deg,#818cf8,#5eead4)}
+.calc{border-radius:14px;border-color:rgba(94,234,212,.6)}
+.tb{background:rgba(255,255,255,.06)}
+.card,.chartbox,.cta{border-radius:22px}
+
+.bo{margin:26px 0 10px}.bo h2{margin:0 0 4px}.bo .muted-p{margin:0 0 12px}
+.bo-card{border-radius:16px;padding:14px 14px 10px;box-shadow:0 18px 40px rgba(2,6,23,.45),inset 0 1px 0 rgba(255,255,255,.04)}
+.bo-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;margin:0 2px 10px}
+.bo-tk{font:800 15px/1.2 system-ui,-apple-system,Segoe UI,sans-serif;letter-spacing:.2px}
+.bo-tk small{font-weight:600;opacity:.65;margin-left:8px;font-size:12px}
+.bo-pills{display:flex;flex-wrap:wrap;gap:6px}
+.bo-pill{display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border-radius:999px;font:600 11.5px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08)}
+.bo-pill i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.bo-wrap{position:relative;border-radius:10px;overflow:hidden}
+.bo-chart{height:380px}@media (max-width:600px){.bo-chart{height:300px}.bo-card{padding:10px 8px 8px}}
+.bo-band{position:absolute;top:0;bottom:26px;z-index:4;display:none;pointer-events:none;border-radius:4px}
+.bo-tag{position:absolute;z-index:5;display:none;pointer-events:none;transform:translate(-50%,0);top:10px;padding:3px 9px;border-radius:999px;font:700 11.5px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;color:#04130b;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.bo-foot{display:flex;justify-content:space-between;gap:10px;font:11px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;opacity:.6;margin:8px 2px 0}
+</style></head>
+<body><main>
+<header class="top">
+<a class="brand" href="https://x.com/TradingIdeas26"><span class="logo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#051016" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>
+<span><b>TradingIdeas26</b><small>Algorithmic breakout research</small></span></a>
+<a class="pill" href="https://x.com/TradingIdeas26">Follow on X</a>
+</header>
+<section class="hero">
+<h1>$RGTI</h1>
+<p class="name">Rigetti Computing Inc &middot; bought at $11.08 &middot; Dec 03, 2026</p>
+<div class="chips"><span class="chip">Technology</span></div>
+</section>
+<section class="bo">
+<h2>The breakout</h2>
+<p class="muted-p">Bought at $11.08 when $RGTI broke above its trend line at $10.97.</p>
+<div class="bo-card" style="background:#0b1d4a;border:1px solid rgba(147,197,253,.30);color:#c7d7f5">
+<div class="bo-head"><span class="bo-tk" style="color:#fff">$RGTI<small>Daily &middot; breakout</small></span>
+<span class="bo-pills"><span class="bo-pill" style="color:#c7d7f5"><i style="background:#93c5fd"></i>Trend line <b style="color:#fff">$10.97</b></span><span class="bo-pill" style="color:#c7d7f5"><i style="background:#fbbf24"></i>Bought <b style="color:#fff">$11.08</b></span></span></div>
+<div class="bo-wrap"><div class="bo-chart" id="bo-chart"></div>
+<div class="bo-band" id="bo-band"></div><div class="bo-tag" id="bo-tag"></div></div>
+<div class="bo-foot"><span>Daily candles to the day of the buy, Dec 03, 2026</span><span>@TradingIdeas26</span></div>
+</div>
+</section>
+<script src="https://unpkg.com/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js" integrity="sha384-JZigAjwiaZtkUbA44CWkPaT3iBb/mU5pO6QOANp+OqHd4q+1+7MG1kzp2OOP9ZfP" crossorigin="anonymous"></script>
+<script>
+(function(){
+var d={"ticker":"RGTI","bars":[{"time":"2026-05-07","open":19.275,"high":19.64,"low":18.065,"close":18.34},{"time":"2026-05-08","open":18.835,"high":19.0,"low":17.75,"close":18.94},{"time":"2026-05-11","open":18.665,"high":20.85,"low":18.332,"close":20.51},{"time":"2026-05-12","open":20.5,"high":21.02,"low":18.2301,"close":19.07},{"time":"2026-05-13","open":19.15,"high":19.17,"low":17.89,"close":18.415},{"time":"2026-05-14","open":18.16,"high":19.835,"low":17.825,"close":19.27},{"time":"2026-05-15","open":18.44,"high":18.47,"low":17.55,"close":17.85},{"time":"2026-05-18","open":17.905,"high":17.93,"low":16.02,"close":16.62},{"time":"2026-05-19","open":16.275,"high":16.76,"low":15.46,"close":15.96},{"time":"2026-05-20","open":16.095,"high":17.21,"low":15.85,"close":16.88},{"time":"2026-05-21","open":18.685,"high":22.1,"low":18.4,"close":22.04},{"time":"2026-05-22","open":22.96,"high":27.785,"low":22.66,"close":26.42},{"time":"2026-05-26","open":26.01,"high":26.57,"low":23.72,"close":25.065},{"time":"2026-05-27","open":24.625,"high":25.8523,"low":23.6201,"close":24.62},{"time":"2026-05-28","open":24.89,"high":27.58,"low":24.15,"close":27.03},{"time":"2026-05-29","open":26.445,"high":26.56,"low":24.435,"close":25.54},{"time":"2026-06-01","open":24.74,"high":26.48,"low":24.05,"close":25.63},{"time":"2026-06-02","open":25.46,"high":27.24,"low":25.43,"close":26.88},{"time":"2026-06-03","open":26.56,"high":28.06,"low":23.78,"close":24.095},{"time":"2026-06-04","open":23.38,"high":25.02,"low":22.95,"close":24.16},{"time":"2026-06-05","open":23.165,"high":23.19,"low":20.1,"close":20.68},{"time":"2026-06-08","open":21.34,"high":22.79,"low":20.725,"close":21.765},{"time":"2026-06-09","open":21.675,"high":22.63,"low":18.4701,"close":19.69},{"time":"2026-06-10","open":19.595,"high":20.84,"low":19.375,"close":19.445},{"time":"2026-06-11","open":19.27,"high":21.2314,"low":19.16,"close":20.63},{"time":"2026-06-12","open":20.66,"high":21.945,"low":20.28,"close":20.98},{"time":"2026-06-15","open":22.47,"high":23.565,"low":22.14,"close":22.7},{"time":"2026-06-16","open":22.05,"high":22.44,"low":20.425,"close":20.64},{"time":"2026-06-17","open":20.95,"high":21.42,"low":20.17,"close":20.245},{"time":"2026-06-18","open":20.78,"high":21.48,"low":19.53,"close":21.36},{"time":"2026-06-22","open":20.87,"high":22.475,"low":20.405,"close":21.38},{"time":"2026-06-23","open":20.675,"high":22.57,"low":20.24,"close":21.28},{"time":"2026-06-24","open":20.81,"high":20.965,"low":19.015,"close":19.53},{"time":"2026-06-25","open":19.99,"high":20.41,"low":18.28,"close":18.41},{"time":"2026-06-26","open":17.93,"high":18.9499,"low":17.71,"close":18.36},{"time":"2026-06-29","open":18.7,"high":19.7991,"low":18.23,"close":19.44},{"time":"2026-06-30","open":19.025,"high":19.705,"low":18.78,"close":19.32},{"time":"2026-07-01","open":19.165,"high":19.74,"low":18.645,"close":18.68},{"time":"2026-07-02","open":18.73,"high":19.675,"low":17.55,"close":17.94},{"time":"2026-07-06","open":17.88,"high":18.71,"low":17.76,"close":17.96},{"time":"2026-07-07","open":17.48,"high":17.545,"low":16.24,"close":16.55},{"time":"2026-07-08","open":16.255,"high":17.06,"low":16.2,"close":16.92},{"time":"2026-07-09","open":16.98,"high":17.3282,"low":16.7,"close":16.99},{"time":"2026-07-10","open":17.16,"high":17.31,"low":16.37,"close":16.54},{"time":"2026-07-13","open":16.17,"high":16.3,"low":15.15,"close":15.36},{"time":"2026-07-14","open":15.845,"high":16.27,"low":15.5784,"close":16.11},{"time":"2026-07-15","open":16.16,"high":16.38,"low":14.91,"close":15.25},{"time":"2026-07-16","open":14.83,"high":14.965,"low":13.93,"close":14.1},{"time":"2026-07-17","open":13.68,"high":14.58,"low":13.4101,"close":14.11},{"time":"2026-07-20","open":14.34,"high":14.68,"low":14.14,"close":14.25},{"time":"2026-07-21","open":14.74,"high":15.395,"low":14.6758,"close":15.28},{"time":"2026-07-22","open":15.035,"high":15.555,"low":15.0,"close":15.23},{"time":"2026-07-23","open":14.795,"high":15.6,"low":14.665,"close":14.85},{"time":"2026-07-24","open":14.85,"high":14.8999,"low":14.14,"close":14.15},{"time":"2026-07-27","open":15.09,"high":16.12,"low":14.88,"close":15.64},{"time":"2026-07-28","open":15.042,"high":15.11,"low":14.0501,"close":14.52},{"time":"2026-07-29","open":14.32,"high":14.43,"low":13.13,"close":13.22},{"time":"2026-07-30","open":13.6,"high":15.0,"low":13.49,"close":14.86},{"time":"2026-07-31","open":15.195,"high":15.625,"low":14.765,"close":14.95},{"time":"2026-08-03","open":14.93,"high":16.3,"low":14.71,"close":16.02},{"time":"2026-08-04","open":16.505,"high":17.72,"low":16.48,"close":17.45},{"time":"2026-08-05","open":17.24,"high":17.46,"low":16.6898,"close":16.78},{"time":"2026-08-06","open":16.15,"high":17.14,"low":16.06,"close":16.53},{"time":"2026-08-07","open":16.775,"high":17.95,"low":16.405,"close":17.94},{"time":"2026-08-10","open":17.91,"high":18.285,"low":17.485,"close":17.65},{"time":"2026-08-11","open":17.94,"high":18.24,"low":17.5,"close":18.09},{"time":"2026-08-12","open":18.57,"high":18.67,"low":17.7297,"close":18.42},{"time":"2026-08-13","open":18.32,"high":19.365,"low":18.31,"close":18.62},{"time":"2026-08-14","open":18.435,"high":19.25,"low":18.4,"close":18.82},{"time":"2026-08-17","open":18.78,"high":18.955,"low":18.21,"close":18.67},{"time":"2026-08-18","open":17.61,"high":18.6351,"low":17.52,"close":17.71},{"time":"2026-08-19","open":17.375,"high":17.815,"low":16.67,"close":17.0},{"time":"2026-08-20","open":16.9,"high":16.97,"low":15.665,"close":16.065},{"time":"2026-08-21","open":16.315,"high":18.055,"low":16.3,"close":17.91},{"time":"2026-08-24","open":17.495,"high":17.5,"low":16.31,"close":16.37},{"time":"2026-08-25","open":16.82,"high":17.24,"low":16.34,"close":16.94},{"time":"2026-08-26","open":16.7,"high":16.94,"low":15.9295,"close":15.94},{"time":"2026-08-27","open":16.285,"high":16.68,"low":16.01,"close":16.44},{"time":"2026-08-28","open":16.25,"high":16.36,"low":15.44,"close":15.59},{"time":"2026-08-31","open":15.47,"high":15.89,"low":15.45,"close":15.66},{"time":"2026-09-01","open":15.018,"high":15.29,"low":14.81,"close":14.99},{"time":"2026-09-02","open":14.82,"high":15.05,"low":14.595,"close":14.87},{"time":"2026-09-03","open":14.84,"high":15.32,"low":14.83,"close":15.18},{"time":"2026-09-04","open":15.22,"high":15.4601,"low":15.01,"close":15.2},{"time":"2026-09-08","open":16.385,"high":17.05,"low":15.37,"close":15.81},{"time":"2026-09-09","open":15.63,"high":15.94,"low":15.155,"close":15.24},{"time":"2026-09-10","open":14.89,"high":15.43,"low":14.84,"close":15.16},{"time":"2026-09-11","open":15.34,"high":15.78,"low":15.08,"close":15.27},{"time":"2026-09-14","open":14.55,"high":15.595,"low":14.522,"close":15.27},{"time":"2026-09-15","open":15.13,"high":15.53,"low":14.99,"close":15.09},{"time":"2026-09-16","open":15.2,"high":15.32,"low":14.41,"close":14.79},{"time":"2026-09-17","open":15.33,"high":16.16,"low":15.3,"close":15.99},{"time":"2026-09-18","open":16.25,"high":16.32,"low":15.09,"close":15.76},{"time":"2026-09-21","open":16.21,"high":16.56,"low":16.11,"close":16.53},{"time":"2026-09-22","open":16.485,"high":16.57,"low":16.06,"close":16.52},{"time":"2026-09-23","open":17.625,"high":17.66,"low":15.97,"close":16.005},{"time":"2026-09-24","open":15.67,"high":16.6,"low":15.6001,"close":16.5},{"time":"2026-09-25","open":16.485,"high":17.2951,"low":16.36,"close":16.66},{"time":"2026-09-28","open":16.45,"high":16.7,"low":15.89,"close":15.95},{"time":"2026-09-29","open":16.38,"high":16.425,"low":15.73,"close":15.74},{"time":"2026-09-30","open":15.855,"high":16.5275,"low":15.7,"close":15.74},{"time":"2026-10-01","open":15.76,"high":15.985,"low":15.51,"close":15.62},{"time":"2026-10-02","open":16.055,"high":16.105,"low":15.15,"close":15.25},{"time":"2026-10-05","open":15.25,"high":15.3,"low":14.815,"close":15.15},{"time":"2026-10-06","open":15.28,"high":15.77,"low":14.995,"close":15.17},{"time":"2026-10-07","open":14.745,"high":14.89,"low":14.45,"close":14.59},{"time":"2026-10-08","open":14.41,"high":14.61,"low":13.7403,"close":14.14},{"time":"2026-10-09","open":14.3,"high":14.375,"low":13.78,"close":14.03},{"time":"2026-10-12","open":13.84,"high":13.84,"low":13.23,"close":13.25},{"time":"2026-10-13","open":12.921,"high":13.07,"low":12.75,"close":12.78},{"time":"2026-10-14","open":12.36,"high":12.39,"low":11.55,"close":11.68},{"time":"2026-10-15","open":11.26,"high":12.69,"low":11.11,"close":12.63},{"time":"2026-10-16","open":12.32,"high":12.6,"low":11.78,"close":11.8},{"time":"2026-10-19","open":12.355,"high":12.355,"low":11.565,"close":11.67},{"time":"2026-10-20","open":11.382,"high":12.01,"low":11.34,"close":11.66},{"time":"2026-10-21","open":11.88,"high":12.169,"low":11.74,"close":12.05},{"time":"2026-10-22","open":11.54,"high":11.97,"low":11.29,"close":11.48},{"time":"2026-10-23","open":11.32,"high":11.61,"low":11.19,"close":11.52},{"time":"2026-10-26","open":11.385,"high":11.68,"low":11.1214,"close":11.44},{"time":"2026-10-27","open":11.65,"high":12.4694,"low":11.61,"close":12.44},{"time":"2026-10-28","open":12.488,"high":12.59,"low":12.1011,"close":12.4},{"time":"2026-10-29","open":12.24,"high":12.38,"low":11.875,"close":12.06},{"time":"2026-10-30","open":11.385,"high":11.52,"low":10.82,"close":11.25},{"time":"2026-11-02","open":11.37,"high":11.65,"low":10.6,"close":10.67},{"time":"2026-11-03","open":10.82,"high":11.345,"low":10.82,"close":11.085},{"time":"2026-11-04","open":11.03,"high":11.53,"low":10.8,"close":11.21},{"time":"2026-11-05","open":10.76,"high":10.89,"low":9.191,"close":9.85},{"time":"2026-11-06","open":10.24,"high":11.9,"low":10.08,"close":11.75},{"time":"2026-11-09","open":11.825,"high":13.225,"low":11.67,"close":12.98},{"time":"2026-11-10","open":12.58,"high":12.9,"low":12.0424,"close":12.15},{"time":"2026-11-11","open":12.99,"high":12.99,"low":11.07,"close":11.11},{"time":"2026-11-12","open":10.67,"high":10.98,"low":10.29,"close":10.33},{"time":"2026-11-13","open":10.3,"high":10.3,"low":9.4523,"close":9.62},{"time":"2026-11-16","open":9.22,"high":9.38,"low":9.0,"close":9.06},{"time":"2026-11-17","open":9.11,"high":9.12,"low":8.231,"close":8.46},{"time":"2026-11-18","open":8.62,"high":8.81,"low":8.23,"close":8.33},{"time":"2026-11-19","open":8.5975,"high":9.055,"low":8.03,"close":8.06},{"time":"2026-11-20","open":7.845,"high":8.1,"low":7.08,"close":7.16},{"time":"2026-11-23","open":8.24,"high":8.62,"low":8.0701,"close":8.095},{"time":"2026-11-24","open":7.8,"high":7.8814,"low":7.3405,"close":7.59},{"time":"2026-11-25","open":7.165,"high":8.065,"low":6.87,"close":7.85},{"time":"2026-11-27","open":8.28,"high":8.62,"low":7.94,"close":8.53},{"time":"2026-11-30","open":8.69,"high":9.035,"low":8.48,"close":8.91},{"time":"2026-12-01","open":9.18,"high":9.98,"low":9.03,"close":9.92},{"time":"2026-12-02","open":9.62,"high":10.49,"low":9.51,"close":10.36},{"time":"2026-12-03","open":11.06,"high":11.06,"low":11.06,"close":11.06}],"resistance":[{"time":"2026-06-03","value":28.06},{"time":"2026-06-04","value":27.9254},{"time":"2026-06-05","value":27.7909},{"time":"2026-06-08","value":27.6563},{"time":"2026-06-09","value":27.5218},{"time":"2026-06-10","value":27.3872},{"time":"2026-06-11","value":27.2527},{"time":"2026-06-12","value":27.1181},{"time":"2026-06-15","value":26.9836},{"time":"2026-06-16","value":26.849},{"time":"2026-06-17","value":26.7145},{"time":"2026-06-18","value":26.5799},{"time":"2026-06-22","value":26.4454},{"time":"2026-06-23","value":26.3108},{"time":"2026-06-24","value":26.1762},{"time":"2026-06-25","value":26.0417},{"time":"2026-06-26","value":25.9071},{"time":"2026-06-29","value":25.7726},{"time":"2026-06-30","value":25.638},{"time":"2026-07-01","value":25.5035},{"time":"2026-07-02","value":25.3689},{"time":"2026-07-06","value":25.2344},{"time":"2026-07-07","value":25.0998},{"time":"2026-07-08","value":24.9653},{"time":"2026-07-09","value":24.8307},{"time":"2026-07-10","value":24.6962},{"time":"2026-07-13","value":24.5616},{"time":"2026-07-14","value":24.4271},{"time":"2026-07-15","value":24.2925},{"time":"2026-07-16","value":24.1579},{"time":"2026-07-17","value":24.0234},{"time":"2026-07-20","value":23.8888},{"time":"2026-07-21","value":23.7543},{"time":"2026-07-22","value":23.6197},{"time":"2026-07-23","value":23.4852},{"time":"2026-07-24","value":23.3506},{"time":"2026-07-27","value":23.2161},{"time":"2026-07-28","value":23.0815},{"time":"2026-07-29","value":22.947},{"time":"2026-07-30","value":22.8124},{"time":"2026-07-31","value":22.6779},{"time":"2026-08-03","value":22.5433},{"time":"2026-08-04","value":22.4087},{"time":"2026-08-05","value":22.2742},{"time":"2026-08-06","value":22.1396},{"time":"2026-08-07","value":22.0051},{"time":"2026-08-10","value":21.8705},{"time":"2026-08-11","value":21.736},{"time":"2026-08-12","value":21.6014},{"time":"2026-08-13","value":21.4669},{"time":"2026-08-14","value":21.3323},{"time":"2026-08-17","value":21.1978},{"time":"2026-08-18","value":21.0632},{"time":"2026-08-19","value":20.9287},{"time":"2026-08-20","value":20.7941},{"time":"2026-08-21","value":20.6596},{"time":"2026-08-24","value":20.525},{"time":"2026-08-25","value":20.3904},{"time":"2026-08-26","value":20.2559},{"time":"2026-08-27","value":20.1213},{"time":"2026-08-28","value":19.9868},{"time":"2026-08-31","value":19.8522},{"time":"2026-09-01","value":19.7177},{"time":"2026-09-02","value":19.5831},{"time":"2026-09-03","value":19.4486},{"time":"2026-09-04","value":19.314},{"time":"2026-09-08","value":19.1795},{"time":"2026-09-09","value":19.0449},{"time":"2026-09-10","value":18.9104},{"time":"2026-09-11","value":18.7758},{"time":"2026-09-14","value":18.6412},{"time":"2026-09-15","value":18.5067},{"time":"2026-09-16","value":18.3721},{"time":"2026-09-17","value":18.2376},{"time":"2026-09-18","value":18.103},{"time":"2026-09-21","value":17.9685},{"time":"2026-09-22","value":17.8339},{"time":"2026-09-23","value":17.6994},{"time":"2026-09-24","value":17.5648},{"time":"2026-09-25","value":17.4303},{"time":"2026-09-28","value":17.2957},{"time":"2026-09-29","value":17.1612},{"time":"2026-09-30","value":17.0266},{"time":"2026-10-01","value":16.8921},{"time":"2026-10-02","value":16.7575},{"time":"2026-10-05","value":16.6229},{"time":"2026-10-06","value":16.4884},{"time":"2026-10-07","value":16.3538},{"time":"2026-10-08","value":16.2193},{"time":"2026-10-09","value":16.0847},{"time":"2026-10-12","value":15.9502},{"time":"2026-10-13","value":15.8156},{"time":"2026-10-14","value":15.6811},{"time":"2026-10-15","value":15.5465},{"time":"2026-10-16","value":15.412},{"time":"2026-10-19","value":15.2774},{"time":"2026-10-20","value":15.1429},{"time":"2026-10-21","value":15.0083},{"time":"2026-10-22","value":14.8738},{"time":"2026-10-23","value":14.7392},{"time":"2026-10-26","value":14.6046},{"time":"2026-10-27","value":14.4701},{"time":"2026-10-28","value":14.3355},{"time":"2026-10-29","value":14.201},{"time":"2026-10-30","value":14.0664},{"time":"2026-11-02","value":13.9319},{"time":"2026-11-03","value":13.7973},{"time":"2026-11-04","value":13.6628},{"time":"2026-11-05","value":13.5282},{"time":"2026-11-06","value":13.3937},{"time":"2026-11-09","value":13.2591},{"time":"2026-11-10","value":13.1246},{"time":"2026-11-11","value":12.99},{"time":"2026-11-12","value":12.8554},{"time":"2026-11-13","value":12.7209},{"time":"2026-11-16","value":12.5863},{"time":"2026-11-17","value":12.4518},{"time":"2026-11-18","value":12.3172},{"time":"2026-11-19","value":12.1827},{"time":"2026-11-20","value":12.0481},{"time":"2026-11-23","value":11.9136},{"time":"2026-11-24","value":11.779},{"time":"2026-11-25","value":11.6445},{"time":"2026-11-27","value":11.5099},{"time":"2026-11-30","value":11.3754},{"time":"2026-12-01","value":11.2408},{"time":"2026-12-02","value":11.1062},{"time":"2026-12-03","value":10.9717}],"hard_stop":null,"bought":11.08,"bought_time":"2026-12-03","level":10.97,"look":{"card":"#0b1d4a","border":"rgba(147,197,253,.30)","bg":"#123a8c","bg2":"#0a1633","text":"#c7d7f5","grid":"rgba(191,219,254,.08)","axis":"rgba(191,219,254,.22)","up":"#34d399","dn":"#fb7185","trend":"#93c5fd","stop":"#fb7185","fill":"#fbbf24","mark":"rgba(191,219,254,.08)","support":"#3fb950"}},L=d.look;
+if(!window.LightweightCharts)return;
+var el=document.getElementById('bo-chart'),band=document.getElementById('bo-band'),tag=document.getElementById('bo-tag');
+var bg=L.bg2?{type:'gradient',topColor:L.bg,bottomColor:L.bg2}:{type:'solid',color:L.bg};
+var chart=LightweightCharts.createChart(el,{autoSize:true,
+ layout:{background:bg,textColor:L.text,fontSize:11,fontFamily:'system-ui,-apple-system,Segoe UI,sans-serif'},
+ grid:{vertLines:{color:L.grid},horzLines:{color:L.grid}},
+ rightPriceScale:{borderColor:L.axis,scaleMargins:{top:.12,bottom:.1}},
+ timeScale:{borderColor:L.axis,timeVisible:false},
+ crosshair:{mode:0},
+ watermark:{visible:true,text:d.ticker,fontSize:64,fontStyle:'bold',color:L.mark,horzAlign:'center',vertAlign:'center'},
+ handleScroll:false,handleScale:false});
+var c=chart.addCandlestickSeries({upColor:L.up,downColor:L.dn,borderUpColor:L.up,borderDownColor:L.dn,wickUpColor:L.up,wickDownColor:L.dn,lastValueVisible:false,priceLineVisible:false});
+c.setData(d.bars);
+if(d.resistance&&d.resistance.length)chart.addLineSeries({color:L.trend,lineWidth:3,priceLineVisible:false,lastValueVisible:true,title:'Trend line'}).setData(d.resistance);
+if(d.buy_support&&d.buy_support.length)chart.addLineSeries({color:L.support,lineWidth:3,priceLineVisible:false,lastValueVisible:true,title:'Buy support'}).setData(d.buy_support);
+if(d.hard_stop)c.createPriceLine({price:d.hard_stop,color:L.stop,lineWidth:2,lineStyle:2,axisLabelVisible:true,title:'Stop'});
+if(d.bought)c.createPriceLine({price:d.bought,color:L.fill,lineWidth:2,lineStyle:0,axisLabelVisible:true,title:'Bought'});
+c.setMarkers([{time:d.bought_time,position:'belowBar',color:L.up,shape:'arrowUp',size:2}]);
+var n=d.bars.length;
+chart.timeScale().setVisibleLogicalRange({from:Math.max(-1,n-(el.clientWidth<520?42:60)),to:n+(el.clientWidth<520?5:7)});
+tag.textContent=(d.entry_kind==='support'?'▲ Bought at support':'▲ Breakout')+(d.level?' $'+(+d.level).toFixed(2):'');
+tag.style.background=L.up;
+band.style.background='linear-gradient(180deg,'+L.up+'00 0%,'+L.up+'33 45%,'+L.up+'00 100%)';
+var place=function(){var x=chart.timeScale().timeToCoordinate(d.bought_time);
+ if(x==null){band.style.display=tag.style.display='none';return;}
+ var w=Math.max(10,chart.timeScale().options().barSpacing*1.6);
+ band.style.display=tag.style.display='block';
+ band.style.left=(x-w/2)+'px';band.style.width=w+'px';tag.style.left=x+'px';};
+chart.timeScale().subscribeVisibleLogicalRangeChange(function(){requestAnimationFrame(place);});
+if(window.ResizeObserver)new ResizeObserver(function(){requestAnimationFrame(place);}).observe(el);
+[60,300,900,2000].forEach(function(t){setTimeout(place,t);});
+})();
+</script>
+<section class="frame">
+<div class="eyebrow">My 5-year valuation</div>
+<p class="fhead">My 5-year valuation for $RGTI: about <em>$20</em> by 2031.</p><div class="tape"><span>$RGTI</span><span>PX 11.08</span><span>REV NTM 0.04B</span><span>P/S 92.2</span><span>5Y VALUE 20</span></div><div class="kpis"><div class="kpi main"><span>Upside in 5 years</span><b>+78%</b></div><div class="kpi"><span>Price today</span><b>$11.08</b></div><div class="kpi"><span>Value 2031</span><b>&asymp; $20</b></div><div class="kpi"><span>Per year</span><b>+12.23%</b></div></div>
+<ol class="steps"><li><span class="sn">1</span><div class="sb"><div class="st">Revenue next year</div><p>Analysts expect <b>$0.04B</b> of revenue in FY2027, <b>+104%</b> on FY2026.</p></div></li><li><span class="sn">2</span><div class="sb"><div class="st">Revenue growth</div><p>Fast growth slows: each year keeps 30% of its lead over 8%, the pattern of the 1,000 largest companies since 1950. Five years of it takes revenue to <b>$0.09B</b>, &times;2.08:</p><div class="bars"><div class="bar"><div class="tr"><b>$41M</b><i style="height:38%"></i></div><small>FY2027</small></div><div class="bar"><div class="tr"><b>$56M</b><i style="height:51%"></i></div><small></small></div><div class="bar"><div class="tr"><b>$66M</b><i style="height:60%"></i></div><small></small></div><div class="bar"><div class="tr"><b>$73M</b><i style="height:66%"></i></div><small></small></div><div class="bar"><div class="tr"><b>$79M</b><i style="height:72%"></i></div><small></small></div><div class="bar end"><div class="tr"><b>$85M</b><i style="height:78%"></i></div><small>In 5 years</small></div></div><p>Over the same years the share count grows &times;1.17, so each share's part grows less.</p></div></li><li><span class="sn">3</span><div class="sb"><div class="st">The price tag</div><p>Today the market pays <b>$92.20 for every $1</b> of FY2027 revenue ($3.79B &divide; $0.04B). At the same price tag:</p><div class="calc"><span>$11.08 &times; 2.08 &divide; 1.17</span><b>&asymp; $20</b></div></div></li></ol>
+<p class="note"><span class="trust"><span class="tb">&#10003; Analyst revenue consensus (Alpha Vantage)</span></span> <b>Stress test:</b> not shown &mdash; FY2027 revenue of $0.04B is under $1B, below the companies the base rates come from.</p>
+<p class="own">Not investment advice. I own $RGTI; my system may sell it at any time without notice.</p>
+</section>
+<div class="cta-line"><span>New entries as they happen, with the chart and the reasoning.</span>
+<a class="pill" href="https://x.com/TradingIdeas26">@TradingIdeas26</a></div>
+<section class="detail">
+<h2>The detailed model</h2>
+<p class="muted-p">Revenue model: the same numbers, with the two corrections a headline case leaves out.</p>
+<figure class="chartbox"><svg viewBox="0 0 640 270" class="chart wide" role="img" aria-label="Price path of each case over five years"><line x1="64" y1="236.0" x2="556" y2="236.0" class="g"/><text x="56" y="240.0" class="ax" text-anchor="end">$10</text><line x1="64" y1="181.5" x2="556" y2="181.5" class="g"/><text x="56" y="185.5" class="ax" text-anchor="end">$13</text><line x1="64" y1="127.0" x2="556" y2="127.0" class="g"/><text x="56" y="131.0" class="ax" text-anchor="end">$15</text><line x1="64" y1="72.5" x2="556" y2="72.5" class="g"/><text x="56" y="76.5" class="ax" text-anchor="end">$18</text><line x1="64" y1="18.0" x2="556" y2="18.0" class="g"/><text x="56" y="22.0" class="ax" text-anchor="end">$21</text><line x1="64" y1="212.2" x2="556" y2="212.2" class="today"/><path d="M64.0,212.2 L162.4,185.5 L260.8,155.5 L359.2,121.9 L457.6,84.2 L556.0,41.8" class="ln c-a"/><circle cx="556.0" cy="41.8" r="5" class="dot c-a"/><text x="564.0" y="45.8" class="lb c-a">$20</text><text x="64.0" y="262" class="ax" text-anchor="middle">2026</text><text x="162.4" y="262" class="ax" text-anchor="middle">2027</text><text x="260.8" y="262" class="ax" text-anchor="middle">2028</text><text x="359.2" y="262" class="ax" text-anchor="middle">2029</text><text x="457.6" y="262" class="ax" text-anchor="middle">2030</text><text x="556.0" y="262" class="ax" text-anchor="middle">2031</text></svg><svg viewBox="0 0 340 230" class="chart narrow" role="img" aria-label="Price path of each case over five years"><line x1="52" y1="196.0" x2="280" y2="196.0" class="g"/><text x="44" y="200.0" class="ax" text-anchor="end">$10</text><line x1="52" y1="151.5" x2="280" y2="151.5" class="g"/><text x="44" y="155.5" class="ax" text-anchor="end">$13</text><line x1="52" y1="107.0" x2="280" y2="107.0" class="g"/><text x="44" y="111.0" class="ax" text-anchor="end">$15</text><line x1="52" y1="62.5" x2="280" y2="62.5" class="g"/><text x="44" y="66.5" class="ax" text-anchor="end">$18</text><line x1="52" y1="18.0" x2="280" y2="18.0" class="g"/><text x="44" y="22.0" class="ax" text-anchor="end">$21</text><line x1="52" y1="176.5" x2="280" y2="176.5" class="today"/><path d="M52.0,176.5 L97.6,154.7 L143.2,130.3 L188.8,102.8 L234.4,72.0 L280.0,37.5" class="ln c-a"/><circle cx="280.0" cy="37.5" r="5" class="dot c-a"/><text x="288.0" y="41.5" class="lb c-a">$20</text><text x="52.0" y="222" class="ax" text-anchor="middle">2026</text><text x="97.6" y="222" class="ax" text-anchor="middle">2027</text><text x="143.2" y="222" class="ax" text-anchor="middle">2028</text><text x="188.8" y="222" class="ax" text-anchor="middle">2029</text><text x="234.4" y="222" class="ax" text-anchor="middle">2030</text><text x="280.0" y="222" class="ax" text-anchor="middle">2031</text></svg><figcaption><span class="key today"><i></i>Today $11</span><span class="key c-a"><i></i>My valuation</span></figcaption></figure>
+<div class="cards"><div class="card "><div class="card-k">My valuation</div><div class="card-v">+78%</div><div class="card-s">+12.2% a year &middot; about $20 in 5 years</div><div class="card-n">Today's 92.2&times; sales held</div></div><div class="card muted"><div class="card-k">Stress test</div><div class="card-n">Not shown: FY2027 revenue of $0.04B is under $1B, below the companies the base rates come from.</div></div></div>
+<h3>What goes in</h3>
+<table><tr><td>Price used</td><td>$11.08</td></tr><tr><td>Revenue, next two fiscal years</td><td>$0.02B &rarr; $0.04B (+104.0%)</td></tr><tr><td>Market value at this price</td><td>$3.79B</td></tr><tr><td>Price-to-sales on FY2027 revenue</td><td>92.20&times;</td></tr><tr><td>Share count, last 12 months</td><td>+4.3% &rarr; &times;1.17 over 5 years</td></tr><tr><td>Analysts' average 12-month target</td><td>$19.74 (+78.2%)</td></tr></table>
+<h3>How it is computed</h3>
+<p>Analysts expect no profit per share next year, so this values revenue. Value in five years = today's price &times; the growth in revenue &divide; the growth in the share count. My valuation holds today's price for each $1 of sales, so the price grows exactly as fast as revenue per share &mdash; the earnings model's logic, on sales.</p><p>Revenue after the two consensus years fades toward 8% a year, keeping 30% of each year's excess &mdash; the persistence measured for the 1,000 largest companies over 1950-2015 (Mauboussin et al., <i>The Base Rate Book</i>). The starting rate is capped at 122%, the 98th percentile of one-year sales growth (Chan, Karceski &amp; Lakonishok 2003).</p>
+<h3>Revenue after FY2027, growth fading toward 8%</h3><table><tr><th></th><th>Growth</th><th>Revenue</th></tr><tr><td>FY2028</td><td>+36.8%</td><td>$0.06B</td></tr><tr><td>FY2029</td><td>+16.6%</td><td>$0.07B</td></tr><tr><td>FY2030</td><td>+10.6%</td><td>$0.07B</td></tr><tr><td>FY2031</td><td>+8.8%</td><td>$0.08B</td></tr><tr><td>FY2032</td><td>+8.2%</td><td>$0.09B</td></tr></table>
+</section>
+<section class="cta">
+<h2>Catch the next breakout</h2>
+<p>An algorithm trading breakouts with real money. Follow for the next entry as it
+happens, the chart it broke out of, and a valuation like this one.</p>
+<div class="row"><a class="btn" href="https://x.com/intent/follow?screen_name=TradingIdeas26">Follow @TradingIdeas26 on X</a><a class="btn ghost" href="https://t.me/tradingideaslive">Join on Telegram</a><a class="btn ghost" href="https://x.com/intent/tweet?url=https%3A%2F%2Ftradingideas26.github.io%2Fv%2FRGTI-20261203-133917.html&amp;text=%24RGTI+5-year+valuation+by+%40TradingIdeas26">Share on X</a></div>
+</section>
+<footer>
+<p>Automated model estimate from analyst consensus. Analysts' long-term forecasts have
+historically run optimistic. Not investment advice. I own $RGTI, and my system may sell
+it at any time without notice.</p>
+<p>Data: Finviz quote page (fetched 2026-12-03 13:39 UTC); Alpha Vantage (revenue estimates, share counts); FactSet Earnings Insight for the market P/E.</p>
+</footer>
+</main></body></html>
